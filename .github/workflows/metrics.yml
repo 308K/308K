@@ -15,27 +15,59 @@ jobs:
         with:
           token: ${{ secrets.METRICS_TOKEN }}
 
-          # Options
+          # 用户名
           user: 308K
+          # 统计范围：个人仓库(owner) + 所在组织仓库(organization_member)
+          repositories_affiliations: owner, organization_member
+          # 卡片模板：classic 为经典默认样式
           template: classic
+          # 基础展示模块：页眉(用户名/加入时间)、动态统计、社区数据、仓库统计、页脚(更新时间)
           base: header, activity, community, repositories, metadata
-          config_timezone: Asia/Hong_Kong
-          plugin_gists: yes
+          # 时区设置：确保 3D 日历的“今天”和连续提交天数按北京时间计算
+          config_timezone: Asia/Shanghai
+
+          # ================= 显著贡献模块 =================
+          # 开启 Notable contributions（展示在外部组织或高星项目中的贡献徽章）
+          plugin_notable: yes
+
+          # ================= 3D 立体日历模块 =================
+          # 开启 Contributions calendar（3D 立体贡献日历 + 连续提交/日均提交统计）
           plugin_isocalendar: yes
+          # 日历时间跨度：half-year 为半年（可改为 full-year 显示全年）
           plugin_isocalendar_duration: half-year
+
+          # ================= Gists 统计模块 =================
+          # 开启 Gists 统计（展示公开代码片段数量及获赞数）
+          plugin_gists: yes
+
+          # ================= 编程语言统计模块 =================
+          # 开启 Most used languages（常用语言占比进度条）
           plugin_languages: yes
+          # 语言分析总超时保护（单位：分钟），防止仓库过多导致任务卡死
           plugin_languages_analysis_timeout: 15
+          # 单个仓库的语言分析超时限制（单位：分钟）
           plugin_languages_analysis_timeout_repositories: 7.5
+          # 统计范围过滤：仅统计标记语言（HTML/CSS等）和编程语言，排除 JSON/YAML 等纯配置文件
           plugin_languages_categories: markup, programming
+          # 使用 GitHub 官方标准的语言颜色
           plugin_languages_colors: github
-          plugin_languages_limit: 8
+          # 最多展示前 9 种语言
+          plugin_languages_limit: 9
+          # 语言板块显示模式：仅显示“最常用语言”总览
+          plugin_languages_sections: most-used
+          # 语言占比显示阈值：设为 0% 表示不隐藏低占比语言（只要排在前 9 均显示）
+          plugin_languages_threshold: 0%
+          # 以下三项为“近期使用语言”参数（仅当 sections 包含 recently-used 时才会生效）
           plugin_languages_recent_categories: markup, programming
           plugin_languages_recent_days: 14
           plugin_languages_recent_load: 300
-          plugin_languages_sections: most-used
-          plugin_languages_threshold: 0%
+
+          # ================= 代码增删行数模块 =================
+          # 开启代码行数统计（统计仓库累计新增/删除的代码行数）
           plugin_lines: yes
+          # 历史提交回溯限制，减少 API 额度消耗
           plugin_lines_history_limit: 1
+          # 每次运行最多深度统计的仓库数量上限（防止触发 GitHub API 速率限制）
           plugin_lines_repositories_limit: 4
+          # 显示位置：base 表示直接合并展示在基础 Repositories 区域内
           plugin_lines_sections: base
-          plugin_notable: yes
