@@ -49,6 +49,8 @@ jobs:
           plugin_languages_analysis_timeout_repositories: 7.5
           # 统计范围过滤：不统计标记语言/markup（HTML/CSS等），仅统计编程语言，同时排除 JSON/YAML 等纯配置文件
           plugin_languages_categories: programming
+          # 过滤部分语言
+          plugin_languages_ignored: html, css, scss
           # 使用 GitHub 官方标准的语言颜色
           plugin_languages_colors: github
           # 最多展示前 9 种语言
