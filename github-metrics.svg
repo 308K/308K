@@ -69,7 +69,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            345 Commits
+                            348 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -225,14 +225,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="295.9434876195132" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="295.9434876195132" y="0" width="59.72901029719646" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="355.67249791670963" y="0" width="39.92318572153499" height="8" fill="#b92381"/>
-                    <rect mask="url(#languages-bar)" x="395.5956836382446" y="0" width="38.000538530975184" height="8" fill="#41b883"/>
-                    <rect mask="url(#languages-bar)" x="433.59622216921986" y="0" width="12.18559491804743" height="8" fill="#00ADD8"/>
-                    <rect mask="url(#languages-bar)" x="445.78181708726726" y="0" width="10.114328228413038" height="8" fill="#ff3e00"/>
-                    <rect mask="url(#languages-bar)" x="455.8961453156803" y="0" width="2.8714792228795183" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="458.76762453855986" y="0" width="1.2323754614402334" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="294.29429102873183" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="294.29429102873183" y="0" width="58.73405508166279" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="353.02834611039464" y="0" width="39.25815240427901" height="8" fill="#b92381"/>
+                    <rect mask="url(#languages-bar)" x="392.2864985146736" y="0" width="37.36753232818771" height="8" fill="#41b883"/>
+                    <rect mask="url(#languages-bar)" x="429.65403084286135" y="0" width="14.327866305025722" height="8" fill="#ff3e00"/>
+                    <rect mask="url(#languages-bar)" x="443.9818971478871" y="0" width="11.982609448210154" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="455.96450659609724" y="0" width="2.823646633407754" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="458.78815322950504" y="0" width="1.211846770495002" height="8" fill="#3572A5"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -261,15 +261,15 @@
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#00ADD8" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                        </svg>
-                        Go
-                    </div>
-                    <div class="field center no-wrap language">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#ff3e00" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
                         Svelte
+                    </div>
+                    <div class="field center no-wrap language">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                            <path fill="#00ADD8" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                        </svg>
+                        Go
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -1357,7 +1357,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 18 Dec 2026, 21:35:52 (timezone Asia/Shanghai) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 19 Dec 2026, 02:35:48 (timezone Asia/Shanghai) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
